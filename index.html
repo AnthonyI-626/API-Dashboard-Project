@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Dashboard Project</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="main-title">JavaScript API Dashboard</h1>
+    <div class="grid-container">
+      <section class="grid-item" id="dog-api">
+        <h2>🐶 Random Dog</h2>
+        <div id="dog-image-container"></div>
+        <button id="random-dog-button">Get Dog</button>
+      </section>
+
+      <section class="grid-item" id="cat-api">
+        <h2>🐱 Random Cat</h2>
+        <div id="cat-image-container"></div>
+        <button id="random-cat-button">Get Cat</button>
+      </section>
+
+      <section class="grid-item" id="weather-api">
+        <h2>☀️ Phoenix Weather</h2>
+        <div class="output hidden" id="weather-output-container">
+          <p>Max Temp: {maxTemp}</p>
+          <p>Min Temp: {minTemp}</p>
+          <p>Sunrise: {sunrise}</p>
+          <p>Sunset: {sunset}</p>
+        </div>
+        <button id="get-weather">Get Weather</button>
+      </section>
+
+      <section class="grid-item" id="currency-api">
+        <h2>💱 Currency Rates</h2>
+        <input type="number" id="usd-amount" placeholder="Enter Amount(USD)" />
+        <input
+          type="text"
+          id="select-currency"
+          placeholder="Select Currency(e.g. EUR)"
+        />
+        <div class="output" id="currency-output-container"></div>
+        <button id="currency-exchange-button">Get Rates</button>
+        <p id="Result"></p>
+      </section>
+
+      <section class="grid-item" id="movies-api">
+        <h2>Now-Playing Movies</h2>
+        <input text="text" id="movies-id-input" placeholder="Enter Movie(e.g. Jurassic World Rebirth)"/>
+         <div class = "movie-wrapper">
+          <div class="output" id="movies-output"></div>
+        </div>
+        <button id="movie-id-Button">Get Movie</button>
+      </section>
+
+      <section class="grid-item" id="github-api">
+        <h2>🧑‍💻 GitHub User</h2>
+        <input type="text" id="github-username-input" placeholder="Enter GitHub Username" />
+        <div class="output" id="github-output"></div>
+        <button id = "user-id-button">Get User</button>
+      </section>
+
+      <section class="grid-item" id="joke-api">
+        <h2>🤣 Random Joke</h2>
+        <div class="output" id="joke-output"></div>
+        <button onclick="getJoke()">Get Joke</button>
+      </section>
+
+      <section class="grid-item" id="public-api">
+        <h2>📚 Public APIs</h2>
+        <div class="output" id="publicapi-output"></div>
+        <button onclick="getPublicApiInfo()">Show One</button>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
