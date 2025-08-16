@@ -47,8 +47,12 @@
 
       <section class="grid-item" id="movies-api">
         <h2>Now-Playing Movies</h2>
-        <input text="text" id="movies-id-input" placeholder="Enter Movie(e.g. Jurassic World Rebirth)"/>
-         <div class = "movie-wrapper">
+        <input
+          text="text"
+          id="movies-id-input"
+          placeholder="Enter Movie(e.g. Jurassic World Rebirth)"
+        />
+        <div class="movie-wrapper">
           <div class="output" id="movies-output"></div>
         </div>
         <button id="movie-id-Button">Get Movie</button>
@@ -56,21 +60,25 @@
 
       <section class="grid-item" id="github-api">
         <h2>🧑‍💻 GitHub User</h2>
-        <input type="text" id="github-username-input" placeholder="Enter GitHub Username" />
+        <input
+          type="text"
+          id="github-username-input"
+          placeholder="Enter GitHub Username"
+        />
         <div class="output" id="github-output"></div>
-        <button id = "user-id-button">Get User</button>
+        <button id="user-id-button">Get User</button>
       </section>
 
       <section class="grid-item" id="joke-api">
         <h2>🤣 Random Joke</h2>
         <div class="output" id="joke-output"></div>
-        <button onclick="getJoke()">Get Joke</button>
+        <button id="random-joke-button">Get Joke</button>
       </section>
 
       <section class="grid-item" id="public-api">
-        <h2>📚 Public APIs</h2>
-        <div class="output" id="publicapi-output"></div>
-        <button onclick="getPublicApiInfo()">Show One</button>
+        <h2>"Kanye.REST" Qutoes</h2>
+        <div class="output" id="kanye-output"></div>
+        <button id="kanye-quote-button">Click for Kanye's Wisdom</button>
       </section>
     </div>
 
